@@ -1,11 +1,10 @@
 {
   "dependencies": {
-    "com.tripolygon.umodeler-x": "file:com.tripolygon.umodeler-x-1.1.22-pro/com.tripolygon.umodeler-x-1.1.22-pro.tgz",
+    "com.atteneder.gltfast": "https://github.com/atteneder/glTFast.git",
     "com.unity.ai.navigation": "2.0.12",
     "com.unity.burst": "1.8.29",
     "com.unity.cinemachine": "2.10.7",
     "com.unity.collab-proxy": "2.12.4",
-    "com.unity.collections": "6.4.0",
     "com.unity.ext.nunit": "2.0.5",
     "com.unity.feature.characters-animation": "1.0.0",
     "com.unity.feature.gameplay-storytelling": "1.0.0",
